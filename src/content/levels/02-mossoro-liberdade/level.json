@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "02-mossoro-liberdade",
+  "engine": "logic-locks",
+  "order": 2,
+  "title": "Mossoró e a Escola da Abolição",
+  "city": "Mossoró",
+  "map": { "lat": -5.188, "lon": -37.344 },
+  "skills": [{ "code": "EF05CO03", "label": "Lógica com NÃO, E e OU", "verify": true }],
+  "interdisciplinary": ["História", "Cidadania"],
+  "story": {
+    "intro": [
+      "O segundo fragmento está trancado na Escola da Abolição. Cada cadeado guarda uma frase sobre a cidade."
+    ],
+    "dialogue": {
+      "who": "Professora Aurora",
+      "avatar": "aurora",
+      "text": "Um cadeado só abre se você disser se a frase é verdadeira ou falsa. Leia com atenção o E, o OU e o NÃO."
+    },
+    "place": "Em 30 de setembro de 1883, Mossoró libertou as pessoas escravizadas da cidade, quase cinco anos antes da Lei Áurea."
+  },
+  "goal": "Leia a frase de cada cadeado e diga se ela é verdadeira ou falsa para abrir os três.",
+  "guide": {
+    "who": "Professora Aurora",
+    "avatar": "aurora"
+  },
+  "locks": [
+    {
+      "id": "cadeado-1",
+      "label": "Cadeado 1",
+      "op": "not",
+      "prefix": "é verdade que a",
+      "parts": [
+        {
+          "text": "Lei Áurea veio depois de 1883.",
+          "value": true,
+          "why": "A Lei Áurea foi assinada em 1888, quase cinco anos depois de 1883."
+        }
+      ]
+    },
+    {
+      "id": "cadeado-2",
+      "label": "Cadeado 2",
+      "op": "and",
+      "parts": [
+        {
+          "text": "Mossoró fica no Rio Grande do Norte",
+          "value": true,
+          "why": "Mossoró é uma cidade do Oeste Potiguar, no Rio Grande do Norte."
+        },
+        {
+          "text": "aboliu a escravidão antes da Lei Áurea.",
+          "value": true,
+          "why": "Mossoró libertou as pessoas escravizadas em 30 de setembro de 1883."
+        }
+      ]
+    },
+    {
+      "id": "cadeado-3",
+      "label": "Cadeado 3",
+      "op": "or",
+      "parts": [
+        {
+          "text": "Mossoró fica em Pernambuco",
+          "value": false,
+          "why": "Mossoró não fica em Pernambuco; fica no Rio Grande do Norte."
+        },
+        {
+          "text": "fica no Rio Grande do Norte.",
+          "value": true,
+          "why": "Mossoró é um município do Rio Grande do Norte."
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "level": 1,
+      "type": "concept",
+      "text": "NÃO inverte o sentido da frase. E precisa das duas partes verdadeiras. OU aceita pelo menos uma parte verdadeira."
+    },
+    {
+      "level": 2,
+      "type": "visual",
+      "text": "Use a tabelinha ao lado e clique nas etiquetas de cada parte para testar V ou F antes de responder."
+    },
+    {
+      "level": 3,
+      "type": "solution",
+      "text": "Esta é a solução comentada dos três cadeados. Leia cada explicação para entender o operador."
+    }
+  ],
+  "solution": {
+    "cadeado-1": false,
+    "cadeado-2": true,
+    "cadeado-3": true
+  },
+  "solutionNotes": [
+    {
+      "lockId": "cadeado-1",
+      "answer": false,
+      "text": "A Lei Áurea foi em 1888, depois de 1883, então a parte é verdadeira. Com NÃO, o contrário de verdadeiro é falso."
+    },
+    {
+      "lockId": "cadeado-2",
+      "answer": true,
+      "text": "As duas partes são verdadeiras (V E V). Com E, quando as duas são verdadeiras, a frase é verdadeira."
+    },
+    {
+      "lockId": "cadeado-3",
+      "answer": true,
+      "text": "A primeira parte é falsa e a segunda é verdadeira (F OU V). Com OU, basta uma ser verdadeira."
+    }
+  ],
+  "minigame": {
+    "type": "truefalse",
+    "title": "Quiz · direitos e cidadania",
+    "instruction": "Leia cada frase sobre direitos e cidadania e diga se ela é verdadeira ou falsa.",
+    "who": "Professora Aurora",
+    "avatar": "aurora",
+    "source": "ECA (Lei nº 8.069/1990), IBGE (Cidades@, histórico de Mossoró) e TSE (primeiro voto feminino no Brasil)",
+    "statements": [
+      {
+        "text": "Toda criança tem direito de estudar.",
+        "answer": true,
+        "explanation": "O Estatuto da Criança e do Adolescente garante esse direito a todas as crianças."
+      },
+      {
+        "text": "Mossoró aboliu a escravidão em 30 de setembro de 1883, antes da Lei Áurea.",
+        "answer": true,
+        "explanation": "A cidade libertou as pessoas escravizadas quase cinco anos antes da Lei Áurea de 1888."
+      },
+      {
+        "text": "Crianças podem ser proibidas de brincar e descansar.",
+        "answer": false,
+        "explanation": "Brincar, descansar e participar da cultura também são direitos garantidos a todas as crianças."
+      },
+      {
+        "text": "Em Mossoró, Celina Guimarães Viana registrou o primeiro voto feminino do Brasil.",
+        "answer": true,
+        "explanation": "Em 1928, a professora Celina Guimarães se tornou a primeira eleitora do Brasil, em Mossoró."
+      },
+      {
+        "text": "Só algumas pessoas precisam respeitar os direitos dos outros.",
+        "answer": false,
+        "explanation": "A cidadania vale para todos: cada pessoa tem direitos e também o dever de respeitar os demais."
+      }
+    ]
+  },
+  "reflection": {
+    "question": "O que muda se eu ligar a alavanca do Sino?",
+    "prompt": "Explique para um colega a diferença entre uma regra com E e uma regra com OU."
+  },
+  "album": {
+    "title": "Mossoró, Terra da Liberdade",
+    "art": "mossoro-liberdade",
+    "text": "Elevada a cidade em 9 de novembro de 1870, Mossoró entrou para a história em 30 de setembro de 1883 ao abolir a escravidão cinco anos antes da Lei Áurea. Em 1927, a população defendeu a cidade contra o bando de Lampião. Em 1928, Celina Guimarães Viana registrou ali o primeiro voto feminino do Brasil."
+  },
+  "photo": {
+    "file": "02-mossoro-liberdade.jpg",
+    "alt": "Museu Municipal Jornalista Lauro da Escóssia, em Mossoró: prédio azul e lilás com janelas em arco, entre árvores grandes.",
+    "author": "Marcos Elias de Oliveira Júnior",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museu_Municipal_Jornalista_Lauro_da_Esc%C3%B3ssia,_Mossor%C3%B3_(RN).jpg"
+  },
+  "assessment": {
+    "rubric": [
+      "Reconhece: identifica o efeito de NÃO, E e OU em regras simples.",
+      "Aplica com ajuda: combina as três regras usando as dicas.",
+      "Aplica sozinho: resolve as trancas sem dicas e explica por que cada alavanca ficou ligada ou desligada."
+    ],
+    "discussion": [
+      "Por que a Tranca 3 (OU) abriu mesmo com o Sino desligado?",
+      "Onde usamos regras com NÃO, E ou OU no nosso dia a dia?"
+    ]
+  }
+}
